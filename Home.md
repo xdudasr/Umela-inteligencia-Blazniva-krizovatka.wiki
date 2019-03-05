@@ -1,0 +1,1 @@
+Úlohou je nájsť ťahy ako dostať červené auto do najpravejšej pozícií križovatky tak, aby auta nevyšli z križovatky a neprekrývali sa auta. Riešenie je navrhnute pre hlavolam 6x6. Súradnice áut zodpovedajú ľavému hornému rohu. Program vypíše prvé najedené riešenie. V prípade, že nenájdete riešenie, signalizujte neúspešné hľadanie. V diskusii potom analyzujte pozorované výsledky.
